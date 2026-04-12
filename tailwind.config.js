@@ -16,10 +16,9 @@ module.exports = {
       white: "#F5F5F5" //"#fff",
     },
     fontFamily: {
-      sans: ["Georgia", "sans-serif"],
-      serif: ["Poppins", "Merriweather", "serif"],
-      display: ["Oswald"],
-      // roboto: ['var(--font-roboto-mono)'],
+      sans: ["var(--font-poppins)", "Georgia", "sans-serif"],
+      serif: ["var(--font-merriweather)", "serif"],
+      display: ["var(--font-oswald)"],
     },
     fontSize: {
       sm: "0.8rem",

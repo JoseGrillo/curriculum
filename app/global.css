@@ -25,9 +25,6 @@
   h4 {
     @apply font-display;
   }
-  html {
-    font-family: Merriweather;
-  }
 }
 
 .icons-contactme {

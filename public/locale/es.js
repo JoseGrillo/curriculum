@@ -1,31 +1,20 @@
-import { TbBrandNextjs, TbBrandReactNative, TbSeo } from 'react-icons/tb';
-
-import { DiReact, DiNodejs, DiJavascript1, DiCss3Full, DiGithubFull } from 'react-icons/di';
-import {
-  SiTailwindcss,
-  SiTypescript,
-  SiExpress,
-  SiMongodb,
-  SiPrisma,
-  SiStyledcomponents,
-  SiMysql,
-  SiFigma,
-  SiSolidity,
-} from 'react-icons/si';
+import { TbBrandNextjs } from 'react-icons/tb';
+import { DiReact, DiNodejs, DiGithubFull } from 'react-icons/di';
+import { SiTailwindcss, SiTypescript, SiMongodb, SiPrisma } from 'react-icons/si';
 
 export default {
   aboutMe: {
 
     title: "Quién soy",
     body: [
-      "Soy una persona muy motivada y motivadora a la que le apasiona tener un impacto positivo. Poseo una combinación única de habilidades técnicas e interpersonales, gracias a mi formación en informática. Soy capaz de abordar problemas complejos con facilidad y nunca pierdo de vista mi objetivo final, incluso cuando me enfrento a desafíos.",
-      "Cuando no estoy trabajando, me encanta leer y pasar tiempo con mis amigos y mi familia. Creo que mi determinación, mi actitud positiva y mi trabajo duro me convierten en un verdadero activo para cualquier equipo.",
+      "Ingeniero Full-Stack con enfoque en la arquitectura de soluciones inteligentes. Especializado en la orquestación de flujos de trabajo con IA y la automatización de procesos críticos de negocio. Mi enfoque combina la robustez del desarrollo tradicional con la agilidad de las herramientas No-Code/Low-Code para entregar productos de alto impacto en tiempo récord.",
+      "Soy un constructor autodidacta y pragmático que ha liderado negocios reales y ahora aplica esa misma mentalidad estratégica al software. No solo construyo plataformas — construyo la lógica que las hace pensar.",
     ],
   },
   personalData: {
     id: "es",//en
     name: "Jose Grillo",
-    role: "Desarrollador de next.js",
+    role: "AI Full-Stack Engineer | Orquestación y Automatización",
     education: [
       "Tecnico en Informatica, Univ. Tecnologica del Centro (1988-1990)",
       "Abogado, Univ.. Bolivariana de Venezuela (2005-2010)",
@@ -81,7 +70,7 @@ export default {
       },
       {
         id: 'world-0-A',
-        imgUrl: '/images/trello.png',
+        imgUrl: '/images/trello.webp',
         title: 'Trello',
         descripcion: "Desarrollé un clon de Trello utilizando las siguientes tecnologías: Next.js 14,  Server Actions, React, Mongodb,   Prisma, Stripe, Tailwind.  La aplicación incluye todas las características básicas de Trello, como espacios de trabajo, tableros, listas, tarjetas, registros de auditoría/actividad y roles de miembros.  Suscripción de Stripe para cada organización para desbloquear tableros ilimitados",
         codigo: "",
@@ -134,6 +123,15 @@ export default {
         activo: false,
       },
       {
+        id: 'world-diagnosta',
+        imgUrl: '/images/diagnosta.webp',
+        title: 'DIAGNOSTA — Sistema de Inteligencia de Salud con IA',
+        descripcion: "Hackathon CubePath 2026. Construí una clínica digital para APIs: en lugar de solo reportar que una API falló, DIAGNOSTA utiliza una Arquitectura de IA Escalonada (Gemini Flash + Llama 3 70B vía Groq) para generar diagnósticos forenses en lenguaje humano, explicando por qué falló y prediciendo cuándo volverá a ocurrir. Orquestado con n8n como motor autónomo de monitoreo, desplegado en un VPS Nano con Coolify para soberanía total de datos con CI/CD.",
+        codigo: "https://github.com/botGrilo/diagnosta",
+        fuente: "https://youtu.be/sXx-ZUWwUrQ",
+        activo: true,
+      },
+      {
         id: 'world-6',
         imgUrl: '/images/curriculum.webp',
         title: 'Curriculum vitae',
@@ -144,7 +142,7 @@ export default {
       },
       {
         id: 'world-7',
-        imgUrl: '/images/Hilink.png',
+        imgUrl: '/images/Hilink.webp',
         title: 'Zona de acampada',
         descripcion: "En este proyecto, procedi a la creación de una interfaz de usuario elegante que también funciona a la perfección con varias secciones como Heroe, campamentos a explorar, guia de viajes. ",
         codigo: "",
@@ -155,71 +153,29 @@ export default {
 
   },
   skills: {
-    title: "Habilidades",
-    soft: [  //habilidades con la gente
-      { icon: "👂🏼", text: "Empático" },
-      { icon: "💬", text: "Comunicación efectiva" },
-      { icon: "👥", text: "Honesto" },
-      { icon: "⽓", text: "Trabajo en equipo" },
-      { icon: "🐱‍🏍", text: "Orientación al cliente" },
-      { icon: "💡", text: "Pensamiento crítico" },
-      { icon: "👽", text: "Solución creativa de problemas" },
-      { icon: "⌛️", text: "Gestión del tiempo" },
-      { icon: "🧐", text: "Motivación y compromiso" },
+    title: "Especialidades Técnicas",
+    ai: [
+      { icon: "🤖", text: "AI Agents & Orchestration (n8n)" },
+      { icon: "🧠", text: "LLM Integration (OpenAI, Gemini, Llama)" },
+      { icon: "⚡", text: "Prompt Engineering & RAG" },
+      { icon: "🔗", text: "LangChain & Flowise" },
+      { icon: "🔧", text: "Automation Architectures" },
     ],
-    hard: [   //habilidades de programacion
-      { icon: "📗", text: "Corel Draw" },
-
-      {
-        icon: < DiCss3Full />, text: "CSS3"
-      },
-      { icon: "📖", text: "Docusaurus" },
-      { icon: "🔋", text: "Ethers.js" },
-
-      {
-        icon: < SiExpress />, text: "Express"
-      },
-      {
-        icon: <SiFigma />, text: "Figma"
-      },
-      {
-        icon: <DiGithubFull size="1.7rem" />, text: "Git y GitHub"
-      },
-      {
-        icon: < DiJavascript1 />, text: "Javascript"
-      },
-
-      {
-        icon: <SiMongodb />, text: "MongoDB"
-      },
-      {
-        icon: <SiMysql size="2rem" />, text: "MySQL"
-      },
-
-      { icon: <TbBrandNextjs />, text: "Next.js" },
-      {
-        icon: <DiNodejs size="1.7rem" />, text: "Node"
-      },
-      { icon: <SiPrisma />, text: "Prisma" },
+    fullstack: [
+      { icon: <TbBrandNextjs />, text: "Next.js (App Router)" },
       { icon: <DiReact />, text: "React" },
-      {
-        icon: <TbSeo />, text: "SEO (Search Eng ine Optimization)"
-      },
-      {
-        icon: <SiSolidity />, text: "Solidity"
-      },
-      { icon: "📙", text: "Sony Vegas" },
-      {
-        icon: <SiStyledcomponents size="1.7rem" />, text: "Styled-Components"
-      },
-      {
-        icon: <SiTailwindcss />, text: "TailwindCSS"
-      },
-
-      {
-        icon: <SiTypescript />, text: "TypeScript"
-      },
-
+      { icon: <SiTypescript />, text: "TypeScript" },
+      { icon: <DiNodejs size="1.7rem" />, text: "Node.js & Express" },
+      { icon: <SiPrisma />, text: "ORM (Prisma, Drizzle)" },
+      { icon: <SiTailwindcss />, text: "Tailwind CSS" },
+      { icon: <SiMongodb />, text: "Bases de Datos (MongoDB, PostgreSQL)" },
+      { icon: <DiGithubFull size="1.7rem" />, text: "CI/CD & Git" },
+    ],
+    strategy: [
+      { icon: "⚖️", text: "AI Compliance & Legal Tech (Abogado)" },
+      { icon: "💼", text: "Gestión de Producto & Negocios" },
+      { icon: "💬", text: "Comunicación Estratégica" },
+      { icon: "🚀", text: "Metodologías Ágiles" },
     ],
   },
   miSeo: {

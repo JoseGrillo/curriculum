@@ -5,18 +5,18 @@ import Image from 'next/image';
 
 
 const SeoMe = () => {
-  //const { title, body } = data;
-  const id = useId();
-  const idioma = useIdioma()
-  const { title, body } = idioma.idioma.miSeo
+  const idioma = useIdioma();
+  const { title, body } = idioma.idioma.miSeo;
 
+  /* Versión 2 - Forzar Refresh */
   return (
     <section>
       <h2 className='mb-8 text-center font-bold text-black underline decoration-4'> {title} </h2>
       <div className="h-2 bg-green" />
       <div className="bg-grey-light p-6 drop-shadow-md relative">
-
-        <p className="text-gray-600 text-base mt-3 mb-5">{body}</p>
+        {body?.map((el, i) => (
+          <p key={i} className="text-gray-600 text-base mt-2 mb-4">{el}</p>
+        ))}
         <Image
           src='/images/SEO-JoseGrillo2.webp'
           alt="A beautiful image"

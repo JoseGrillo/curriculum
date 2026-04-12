@@ -5,9 +5,8 @@ import useIdioma from "../../hook/useIdioma";
 
 
 const ProfessionalExperience = () => {
-  //const { title, experiences } = data;
-  const idioma = useIdioma()
-  const { title, experiences } = idioma.idioma.professionalData
+  const idioma = useIdioma();
+  const { title, experiences } = idioma.idioma.professionalData;
 
   return (
     <section>

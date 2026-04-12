@@ -1,8 +1,8 @@
 import { create } from "zustand";
 
 
-import en from "/public/locale/en"
-import es from "/public/locale/es"
+import en from "../public/locale/en"
+import es from "../public/locale/es"
 
 const useIdioma = create((set) => ({
   idioma: en,

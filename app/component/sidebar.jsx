@@ -16,7 +16,7 @@ const Sidebar = () => {
 
 
   return (
-    <div className='bg-black flex flex-col  w-full h-auto sm:h-screen sm:justify-stretch sm:w-1/3   overflow-auto items-stretch sm:fixed '>
+    <div className='bg-black hidden sm:flex flex-col  w-full h-auto sm:h-screen sm:justify-stretch sm:w-1/3   overflow-auto items-stretch sm:fixed '>
       {/* sm:fixed */}
 
       <div className='text-white flex flex-col p-10 items-center '>
@@ -36,10 +36,9 @@ const Sidebar = () => {
             priority
             width={300}
             height={300}
-            className='rounded-full h-full mb-6'
-            src='/images/Jose_G_Grillo.jpg' //' /images/JoseGrillo.webp'
+            className='rounded-full h-auto w-full max-w-[250px] mb-6 object-cover aspect-square'
+            src='/images/Jose_G_Grillo.webp'
             alt='jose Gregorio Grillo Hernandez'
-
           />
         </div>
         <div className="flex flex-col self-center text-center ">
