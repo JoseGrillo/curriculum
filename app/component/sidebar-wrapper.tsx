@@ -1,7 +1,4 @@
-"use client";
-import dynamic from "next/dynamic";
-
-const Sidebar = dynamic(() => import("./sidebar"), { ssr: false });
+import Sidebar from "./sidebar";
 
 export default function SidebarWrapper() {
   return <Sidebar />;
