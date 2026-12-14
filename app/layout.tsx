@@ -27,28 +27,31 @@ const oswald = Oswald({
 
 const SITE_URL = "https://josegrillo.vercel.app";
 
+const META_TITLE = "José Grillo · Herramientas digitales para negocios · Tenerife";
+const META_DESCRIPTION =
+  "Construyo las herramientas digitales que tu negocio necesita. Tenerife · disponible ahora · presencial o remoto.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
 
-  title: "Jose Grillo — AI Product Builder & AI-Native Full-Stack Engineer",
-
-  description:
-    "Construyo productos AI-native de punta a punta: arquitectura, IA aplicada, automatización e infraestructura. Actualmente desarrollo VYVOC, plataforma hiperlocal en beta.",
+  title: META_TITLE,
+  description: META_DESCRIPTION,
 
   keywords: [
-    "AI Product Builder",
-    "AI-Native Engineer",
-    "Full-Stack Engineer",
-    "AI Agents",
-    "n8n",
-    "Next.js",
-    "PostgreSQL",
-    "Jose Grillo",
+    "Herramientas digitales para negocios",
+    "Tenerife",
+    "Reservas",
+    "Pedidos por QR",
+    "Automatización",
+    "Páginas web",
     "VYVOC",
+    "botgrilo",
+    "DIAGNOSTA",
+    "José Grillo",
   ],
 
-  authors: [{ name: "Jose Grillo", url: SITE_URL }],
-  creator: "Jose Grillo",
+  authors: [{ name: "José Grillo", url: SITE_URL }],
+  creator: "José Grillo",
 
   alternates: {
     canonical: SITE_URL,
@@ -57,28 +60,26 @@ export const metadata: Metadata = {
   openGraph: {
     type: "profile",
     url: SITE_URL,
-    siteName: "Jose Grillo",
-    title: "Jose Grillo — AI Product Builder & AI-Native Full-Stack Engineer",
-    description:
-      "De operador de negocios a constructor de productos AI-native. Actualmente construyo VYVOC, una plataforma hiperlocal en beta.",
+    siteName: "José Grillo",
+    title: META_TITLE,
+    description: META_DESCRIPTION,
     locale: "es_ES",
     images: [
       {
         url: "/images/Jose_G_Grillo.webp",
-        width: 1200,
-        height: 630,
-        alt: "Jose Grillo — AI Product Builder",
+        width: 400,
+        height: 400,
+        alt: "José Grillo",
       },
     ],
   },
 
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     site: "@grillojg",
     creator: "@grillojg",
-    title: "Jose Grillo — AI Product Builder & AI-Native Full-Stack Engineer",
-    description:
-      "Construyo productos AI-native de punta a punta. Actualmente: VYVOC, plataforma hiperlocal en beta.",
+    title: META_TITLE,
+    description: META_DESCRIPTION,
     images: ["/images/Jose_G_Grillo.webp"],
   },
 
@@ -95,26 +96,24 @@ export const metadata: Metadata = {
 const personSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Jose Grillo",
-  alternateName: "José Grillo",
+  name: "José Grillo",
   url: SITE_URL,
   image: `${SITE_URL}/images/Jose_G_Grillo.webp`,
-  jobTitle: "AI Product Builder · AI-Native Full-Stack Engineer",
-  email: "mailto:grillo.jg@gmail.com",
-  description:
-    "Constructor de productos digitales AI-native. Combino ingeniería full-stack, IA aplicada, automatización y experiencia real de negocio.",
+  jobTitle: "Desarrollador de herramientas digitales para negocios",
+  telephone: "+34747007218",
+  email: "grilotenerife@gmail.com",
+  description: META_DESCRIPTION,
   knowsAbout: [
-    "AI Agents",
-    "LLM Integration",
-    "RAG",
-    "Workflow Orchestration",
     "n8n",
+    "PostgreSQL",
     "Next.js",
     "React",
     "TypeScript",
-    "PostgreSQL",
     "Docker",
-    "Product Engineering",
+    "Cloudflare",
+    "Gemini",
+    "Llama",
+    "OpenAI",
   ],
   sameAs: [
     "https://www.linkedin.com/in/jose-grillo-68b31b38/",
