@@ -1,28 +1,20 @@
 import "./global.css";
 import type { Metadata } from "next";
-import { Poppins, Merriweather, Oswald } from "next/font/google";
-import SidebarWrapper from "./component/sidebar-wrapper";
-import Topbar from "./component/topbar";
+import { Atkinson_Hyperlegible, Fraunces } from "next/font/google";
+import { links } from "./data/links";
 
-const poppins = Poppins({
-  weight: ["400", "700"],
+const fraunces = Fraunces({
+  weight: ["400", "600"],
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-poppins",
+  variable: "--font-fraunces",
 });
 
-const merriweather = Merriweather({
+const atkinson = Atkinson_Hyperlegible({
   weight: ["400", "700"],
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-merriweather",
-});
-
-const oswald = Oswald({
-  weight: ["400", "700"],
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-oswald",
+  variable: "--font-atkinson",
 });
 
 const SITE_URL = "https://josegrillo.vercel.app";
@@ -100,8 +92,8 @@ const personSchema = {
   url: SITE_URL,
   image: `${SITE_URL}/images/Jose_G_Grillo.webp`,
   jobTitle: "Desarrollador de herramientas digitales para negocios",
-  telephone: "+34747007218",
-  email: "grilotenerife@gmail.com",
+  telephone: links.contact.phone,
+  email: links.contact.email,
   description: META_DESCRIPTION,
   knowsAbout: [
     "n8n",
@@ -115,11 +107,7 @@ const personSchema = {
     "Llama",
     "OpenAI",
   ],
-  sameAs: [
-    "https://www.linkedin.com/in/jose-grillo-68b31b38/",
-    "https://github.com/JoseGrillo",
-    "https://twitter.com/grillojg",
-  ],
+  sameAs: [links.social.linkedin, links.social.github, links.social.x],
 };
 
 export default function RootLayout({
@@ -130,21 +118,14 @@ export default function RootLayout({
   return (
     <html
       lang="es"
-      style={{ "--sidebar-w": "320px" } as React.CSSProperties}
-      className={`${poppins.variable} ${merriweather.variable} ${oswald.variable}`}
+      className={`${fraunces.variable} ${atkinson.variable}`}
     >
-      <body className="flex flex-col sm:flex-row bg-[#305378] antialiased">
+      <body className="bg-papel text-tinta font-sans text-base antialiased">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
         />
-
-        <Topbar />
-        <SidebarWrapper />
-
-                <main className="grow-full p-4 pt-20 sm:pt-4 w-full sm:ml-[var(--sidebar-w)] transition-[margin] duration-300">
-          {children}
-        </main>
+        <main>{children}</main>
       </body>
     </html>
   );
