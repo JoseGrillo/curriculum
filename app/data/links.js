@@ -5,6 +5,7 @@ export const links = {
     whatsappCard:
       "https://wa.me/34747007218?text=Hola%20Jos%C3%A9%2C%20vi%20tu%20tarjeta%20y%20quisiera%20consultarte%20sobre%20",
     phone: "+34747007218",
+    phoneDisplay: "747 007 218",
     phoneHref: "tel:+34747007218",
     email: "grilotenerife@gmail.com",
     emailHref:

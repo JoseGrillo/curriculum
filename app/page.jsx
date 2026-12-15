@@ -261,6 +261,29 @@ export default function Home() {
               Lo que puedo construir para tu negocio. Los bots de hoy son
               prototipos que te enseño en vivo: tú me cuentas cómo trabajas.
             </p>
+            <a
+              href={links.navigation.cardQr}
+              aria-label="Mi tarjeta: escanea el código QR o toca aquí"
+              className="mt-8 hidden max-w-[320px] flex-col items-center gap-3 rounded-lg border-2 border-tinta px-5 py-6 text-center lg:flex"
+            >
+              <span className="font-display text-[28px] font-semibold leading-[1.1]">
+                Mi tarjeta
+              </span>
+              <span className="block w-[200px] py-2">
+                <Image
+                  src={links.assets.qrCard}
+                  alt="Código QR que abre josegrillo.vercel.app/tarjeta"
+                  width={200}
+                  height={200}
+                  unoptimized
+                  sizes="200px"
+                  className="h-auto w-full"
+                />
+              </span>
+              <span className="text-[19px] leading-[1.35]">
+                Escanéala con tu móvil o toca aquí.
+              </span>
+            </a>
           </div>
           <div>
             {businessItems.map((item, index) => (
@@ -537,43 +560,25 @@ export default function Home() {
             <a
               href={links.contact.whatsapp}
               {...externalLinkProps}
-              className="inline-flex min-h-[60px] items-center justify-center rounded-lg bg-ocre px-5 text-center text-[22px] font-bold text-tinta lg:justify-start lg:px-7"
+              className="inline-flex min-h-[60px] items-center justify-center rounded-lg bg-ocre px-5 text-center text-[22px] font-bold text-tinta lg:px-7"
             >
-              WhatsApp · 747 00 72 18
+              WhatsApp · {links.contact.phoneDisplay}
             </a>
             <a
               href={links.contact.phoneHref}
-              className="inline-flex min-h-[60px] items-center justify-center rounded-lg border-2 border-tinta px-5 text-center text-[20px] font-bold lg:justify-start lg:px-7"
+              className="inline-flex min-h-[60px] items-center justify-center rounded-lg border-2 border-tinta px-5 text-center text-[20px] font-bold lg:px-7"
             >
-              Llamar · 747 00 72 18
+              Llamar · {links.contact.phoneDisplay}
             </a>
             <a
               href={links.contact.emailHref}
-              className="inline-flex min-h-[60px] items-center justify-center rounded-lg border-2 border-tinta px-5 text-center text-[20px] font-bold lg:justify-start lg:px-7"
+              className="inline-flex min-h-[60px] items-center justify-center rounded-lg border-2 border-tinta px-5 text-center text-[20px] font-bold lg:px-7"
             >
               grilotenerife@gmail.com
             </a>
             <p className="text-[19px] text-texto">
               Tenerife · presencial o a distancia
             </p>
-            <div className="mt-2 hidden items-center gap-5 lg:flex">
-              <div className="w-[200px] flex-none">
-                <Image
-                  src={links.assets.qrCard}
-                  alt="Código QR que abre josegrillo.vercel.app/tarjeta"
-                  width={200}
-                  height={200}
-                  unoptimized
-                  sizes="200px"
-                  className="h-auto w-full"
-                />
-              </div>
-              <p className="text-[19px] leading-[1.4] text-texto">
-                <span className="font-bold">Escanéalo con tu móvil</span>
-                <br />
-                y guardas mi contacto.
-              </p>
-            </div>
           </div>
         </div>
         <nav

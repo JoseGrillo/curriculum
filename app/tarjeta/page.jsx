@@ -13,7 +13,7 @@ const externalLinkProps = {
 };
 
 const buttonBase =
-  "flex min-h-[56px] items-center rounded-lg px-5 font-bold";
+  "flex min-h-[56px] items-center justify-center rounded-lg px-5 text-center font-bold";
 const outlineButton = `${buttonBase} border-2 border-tinta`;
 
 export default function ContactCard() {
@@ -80,7 +80,7 @@ export default function ContactCard() {
           Escríbeme por WhatsApp
         </a>
         <a href={links.contact.phoneHref} className={outlineButton}>
-          Llámame · 747 00 72 18
+          Llámame · {links.contact.phoneDisplay}
         </a>
         <a href={links.contact.emailHref} className={outlineButton}>
           Escríbeme por correo
@@ -97,11 +97,19 @@ export default function ContactCard() {
           web.
         </p>
         <div className="border-t border-linea pt-4 text-center text-[19px] leading-[1.5] text-texto">
-          747 00 72 18
-          <br />
-          grilotenerife@gmail.com
-          <br />
-          Tenerife · presencial o a distancia
+          <a
+            href={links.contact.phoneHref}
+            className="block min-h-[44px] font-bold leading-[44px] underline underline-offset-4"
+          >
+            {links.contact.phoneDisplay}
+          </a>
+          <a
+            href={links.contact.emailHref}
+            className="block min-h-[44px] font-bold leading-[44px] underline underline-offset-4"
+          >
+            grilotenerife@gmail.com
+          </a>
+          <div>Tenerife · presencial o a distancia</div>
         </div>
       </section>
 
