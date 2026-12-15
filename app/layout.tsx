@@ -62,21 +62,21 @@ export const metadata: Metadata = {
     locale: "es_ES",
     images: [
       {
-        url: "/images/Jose_G_Grillo.webp",
-        width: 400,
-        height: 400,
-        alt: "José Grillo",
+        url: "/images/og-jose-grillo.jpg",
+        width: 1200,
+        height: 630,
+        alt: "José Grillo · Herramientas digitales para negocios, Tenerife",
       },
     ],
   },
 
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     site: "@grillojg",
     creator: "@grillojg",
     title: META_TITLE,
     description: META_DESCRIPTION,
-    images: ["/images/Jose_G_Grillo.webp"],
+    images: ["/images/og-jose-grillo.jpg"],
   },
 
   robots: {
