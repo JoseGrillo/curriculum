@@ -3,6 +3,10 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    color-scheme: only light;
+  }
+
   html {
     scroll-behavior: smooth;
   }

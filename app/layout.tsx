@@ -1,5 +1,5 @@
 import "./global.css";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Atkinson_Hyperlegible, Fraunces } from "next/font/google";
 import { links } from "./data/links";
 
@@ -22,6 +22,10 @@ const SITE_URL = "https://josegrillo.vercel.app";
 const META_TITLE = "José Grillo · Herramientas digitales para negocios · Tenerife";
 const META_DESCRIPTION =
   "Construyo las herramientas digitales que tu negocio necesita. Tenerife · disponible ahora · presencial o remoto.";
+
+export const viewport: Viewport = {
+  colorScheme: "only light",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
