@@ -7,6 +7,15 @@ export const links = {
     emailHref: "mailto:grilotenerife@gmail.com",
     cv: "/cv-jose-grillo.pdf",
   },
+  navigation: {
+    business: "#hago",
+    products: "#productos",
+    trajectory: "#trayectoria",
+    started: "#empece",
+    contact: "#contacto",
+    card: "/tarjeta",
+    cardQr: "/tarjeta#qr",
+  },
   social: {
     linkedin: "https://www.linkedin.com/in/jose-grillo-68b31b38/",
     github: "https://github.com/JoseGrillo",

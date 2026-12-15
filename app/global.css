@@ -21,6 +21,11 @@
   section {
     scroll-margin-top: 2rem;
   }
+
+  a,
+  button {
+    @apply focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-ocre;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
