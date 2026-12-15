@@ -7,46 +7,41 @@ module.exports = {
   ],
   theme: {
     colors: {
-      black: "#0F1624",//"#191A19",
-      yellow: "#C1E6E6 ", //Pestaña    #8090F8
-      green: "#0F1624 ", // 4257BD  "#6E2F59", //"#FF5722", //"#68F590",    // franja
-      grey: "#F3F3F3",               //burbuja de skill
-      "grey-light": "#FAFAFA",  //para
-      "green-light": "#FAFAFA",//"#d2eff1",
-      white: "#F5F5F5" //"#fff",
+      papel: "#F4EFE6",
+      tinta: "#1B1A17",
+      ocre: "#D99A00",
+      "ocre-oscuro": "#7A5400",
+      texto: "#3A362F",
+      "texto-suave": "#5A554B",
+      linea: "#D8D0C0",
+      "linea-oscura": "#4A463E",
+      "boton-apagado": "#E4DDCE",
+      "boton-borde": "#8A8272",
+      "recuadro-oscuro": "#34322C",
     },
     fontFamily: {
-      sans: ["var(--font-poppins)", "Georgia", "sans-serif"],
-      serif: ["var(--font-merriweather)", "serif"],
-      display: ["var(--font-oswald)"],
+      sans: ["var(--font-atkinson)", "Arial", "sans-serif"],
+      serif: ["var(--font-fraunces)", "Georgia", "serif"],
+      display: ["var(--font-fraunces)", "Georgia", "serif"],
     },
     fontSize: {
-      sm: "0.8rem",
-      base: "1.2rem",
-      lg: "1.15rem",
-      xl: "1.25rem",
-      "2xl": "1.563rem",
-      "3xl": "1.953rem",
-      "4xl": "2.441rem",
-      "5xl": "3.052rem",
-      "6xl": "3.5rem",
+      sm: "1.125rem",
+      base: "1.375rem",
+      lg: "1.5rem",
+      xl: "1.625rem",
+      "2xl": "2rem",
+      "3xl": "2.125rem",
+      "4xl": "2.25rem",
+      "5xl": "2.75rem",
+      "6xl": "4rem",
     },
     extend: {
       screens: {
         sm: "640px",
-        // => @media (min-width: 640px) { ... }
-
         md: "768px",
-        // => @media (min-width: 768px) { ... }
-
         lg: "1024px",
-        // => @media (min-width: 1024px) { ... }
-
         xl: "1280px",
-        // => @media (min-width: 1280px) { ... }
-
         "2xl": "1536px",
-        // => @media (min-width: 1536px) { ... }
       },
     },
   },
