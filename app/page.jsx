@@ -120,7 +120,7 @@ const socialItems = [
 export default function Home() {
   return (
     <>
-      <header className="border-b border-linea">
+      <header className="sticky top-0 z-50 border-b border-linea bg-papel lg:static">
         <div className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-4 px-5 py-3.5 lg:px-10 lg:py-5">
           <div className="font-display text-[24px] font-semibold lg:text-[28px]">
             José Grillo
@@ -150,8 +150,14 @@ export default function Home() {
               Descargar CV
             </a>
             <a
+              href={links.navigation.cardQr}
+              className="inline-flex min-h-[48px] items-center rounded-lg bg-tinta px-[18px] text-[18px] font-bold text-papel lg:hidden"
+            >
+              Mi QR
+            </a>
+            <a
               href={links.navigation.card}
-              className="inline-flex min-h-[48px] items-center rounded-lg bg-tinta px-[18px] text-[18px] font-bold text-papel lg:px-5 lg:text-[19px]"
+              className="hidden min-h-[48px] items-center rounded-lg bg-tinta px-5 text-[19px] font-bold text-papel lg:inline-flex"
             >
               Mi tarjeta
             </a>
@@ -293,7 +299,7 @@ export default function Home() {
           </h2>
 
           <div className="grid gap-6 lg:grid-cols-[3fr_2fr]">
-            <article className="flex flex-col gap-4 rounded-lg bg-tinta p-6 text-papel lg:gap-[18px] lg:p-9">
+            <article className="flex flex-col gap-4 self-start rounded-lg bg-tinta p-6 text-papel lg:gap-[18px] lg:p-9">
               <div>
                 <p className="text-[18px] font-bold uppercase tracking-[0.06em] text-ocre">
                   En pruebas
@@ -324,7 +330,7 @@ export default function Home() {
                   {...externalLinkProps}
                   className="inline-flex min-h-[56px] items-center justify-center rounded-lg border-2 border-papel px-6 text-center text-[20px] font-bold lg:min-h-[52px]"
                 >
-                  Ver en TikTok
+                  Ver el canal en TikTok
                 </a>
               </div>
               <p className="text-[18px] text-linea">
@@ -484,8 +490,7 @@ export default function Home() {
             Cómo empecé
           </h2>
           <p className="mb-8 max-w-[720px] text-texto">
-            Mis primeros proyectos, de antes de trabajar con IA. Siguen abiertos,
-            tal como los dejé.
+            Mis primeros proyectos, de antes de trabajar con IA.
           </p>
           <div className="grid lg:grid-cols-2 lg:gap-x-14">
             {links.earlyProjects.map((project) => {
@@ -495,13 +500,15 @@ export default function Home() {
                 <article key={project.id} className="border-t border-linea py-5">
                   <h3 className="text-[26px] font-bold">{content.name}</h3>
                   <p className="text-texto">{content.description}</p>
-                  <a
-                    href={project.url}
-                    {...externalLinkProps}
-                    className="inline-flex min-h-[48px] items-center text-[20px] font-bold underline underline-offset-4"
-                  >
-                    Abrir →
-                  </a>
+                  {project.available !== false && (
+                    <a
+                      href={project.url}
+                      {...externalLinkProps}
+                      className="inline-flex min-h-[48px] items-center text-[20px] font-bold underline underline-offset-4"
+                    >
+                      Abrir →
+                    </a>
+                  )}
                 </article>
               );
             })}
@@ -535,11 +542,38 @@ export default function Home() {
               WhatsApp · 747 00 72 18
             </a>
             <a
+              href={links.contact.phoneHref}
+              className="inline-flex min-h-[60px] items-center justify-center rounded-lg border-2 border-tinta px-5 text-center text-[20px] font-bold lg:justify-start lg:px-7"
+            >
+              Llamar · 747 00 72 18
+            </a>
+            <a
               href={links.contact.emailHref}
               className="inline-flex min-h-[60px] items-center justify-center rounded-lg border-2 border-tinta px-5 text-center text-[20px] font-bold lg:justify-start lg:px-7"
             >
               grilotenerife@gmail.com
             </a>
+            <p className="text-[19px] text-texto">
+              Tenerife · presencial o a distancia
+            </p>
+            <div className="mt-2 hidden items-center gap-5 lg:flex">
+              <div className="w-[200px] flex-none">
+                <Image
+                  src={links.assets.qrCard}
+                  alt="Código QR que abre josegrillo.vercel.app/tarjeta"
+                  width={200}
+                  height={200}
+                  unoptimized
+                  sizes="200px"
+                  className="h-auto w-full"
+                />
+              </div>
+              <p className="text-[19px] leading-[1.4] text-texto">
+                <span className="font-bold">Escanéalo con tu móvil</span>
+                <br />
+                y guardas mi contacto.
+              </p>
+            </div>
           </div>
         </div>
         <nav
@@ -561,7 +595,7 @@ export default function Home() {
 
       <footer className="border-t border-linea">
         <div className="mx-auto max-w-[1200px] px-5 pb-10 pt-6 text-[18px] text-texto-suave lg:px-10">
-          Esta web: rendimiento · accesibilidad · buenas prácticas · SEO
+          José Grillo · Icod de los Vinos, Tenerife · 2026
         </div>
       </footer>
     </>
