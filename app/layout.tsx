@@ -85,7 +85,11 @@ export const metadata: Metadata = {
   },
 
   verification: {
-    google: "67dW8fkF0qzhLWdLgAQqp5C2WrWpmGV3nYUYhgiWFAU",
+    google: [
+      "lfYru5NNa1FoaZ7qrfRJVA09WlMpqJBGWdR8JPoNtrI",
+      // token heredado, sin cuenta conocida; se puede quitar cuando Goyo confirme
+      "67dW8fkF0qzhLWdLgAQqp5C2WrWpmGV3nYUYhgiWFAU",
+    ],
   },
 };
 
