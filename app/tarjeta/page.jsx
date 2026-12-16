@@ -2,14 +2,22 @@ import Image from "next/image";
 import { links } from "../data/links";
 
 export const metadata = {
-  title: "Mi tarjeta, José Grillo",
+  title: "José Gregorio Grillo · Tarjeta de contacto · Tenerife",
   description:
-    "Tarjeta de contacto de José Grillo: QR, WhatsApp, teléfono, correo, web y proyectos.",
+    "Tarjeta de contacto de José Gregorio Grillo: QR, WhatsApp, teléfono, correo, web, reseñas de Google y proyectos.",
+  alternates: {
+    canonical: "/tarjeta",
+  },
 };
 
 const externalLinkProps = {
   target: "_blank",
   rel: "noopener",
+};
+
+const googleLinkProps = {
+  target: "_blank",
+  rel: "noopener noreferrer",
 };
 
 const buttonBase =
@@ -26,7 +34,7 @@ export default function ContactCard() {
       <div className="mb-2 mt-4 flex items-center gap-4">
         <Image
           src="/images/foto-jose-oval.webp"
-          alt="José Grillo"
+          alt="José Gregorio Grillo"
           width={910}
           height={1088}
           sizes="92px"
@@ -34,7 +42,7 @@ export default function ContactCard() {
         />
         <div>
           <h1 className="font-display text-[34px] font-semibold leading-[1.1]">
-            José Grillo
+            José Gregorio Grillo
           </h1>
           <p className="text-[20px] text-texto">
             Herramientas digitales para negocios · Tenerife
@@ -111,6 +119,22 @@ export default function ContactCard() {
           </a>
           <div>Tenerife · presencial o a distancia</div>
         </div>
+      </section>
+
+      <section aria-label="Google" className="mt-6 flex flex-col gap-3">
+        <h2 className="text-[18px] font-bold uppercase tracking-[0.06em] text-texto-suave">
+          Google
+        </h2>
+        <a href={links.google.ficha} {...googleLinkProps} className={outlineButton}>
+          Ver en Google
+        </a>
+        <a
+          href={links.google.resena}
+          {...googleLinkProps}
+          className={`${buttonBase} bg-ocre text-tinta`}
+        >
+          Déjame una reseña en Google
+        </a>
       </section>
 
       <section aria-label="Más de mí" className="mt-7 flex flex-col gap-3">

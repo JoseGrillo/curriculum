@@ -123,7 +123,7 @@ export default function Home() {
       <header className="sticky top-0 z-50 border-b border-linea bg-papel lg:static">
         <div className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-4 px-5 py-3.5 lg:px-10 lg:py-5">
           <div className="font-display text-[24px] font-semibold lg:text-[28px]">
-            José Grillo
+            José Gregorio Grillo
           </div>
 
           <nav
@@ -205,7 +205,7 @@ export default function Home() {
         <div className="mx-auto w-[84%] min-w-0 lg:mx-0 lg:w-[380px] lg:flex-none">
           <Image
             src="/images/foto-jose-oval.webp"
-            alt="José Grillo"
+            alt="José Gregorio Grillo"
             width={910}
             height={1088}
             priority
@@ -213,7 +213,7 @@ export default function Home() {
             className="h-auto w-full object-contain"
           />
           <p className="mt-2 text-center text-[19px] text-texto-suave">
-            José Grillo, Icod de los Vinos
+            José Gregorio Grillo, Icod de los Vinos
           </p>
         </div>
       </section>
@@ -600,7 +600,25 @@ export default function Home() {
 
       <footer className="border-t border-linea">
         <div className="mx-auto max-w-[1200px] px-5 pb-10 pt-6 text-[18px] text-texto-suave lg:px-10">
-          José Grillo · Icod de los Vinos, Tenerife · 2026
+          <p>José Gregorio Grillo · Icod de los Vinos, Tenerife · 2026</p>
+          <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a
+              href={links.google.ficha}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[48px] items-center justify-center rounded-lg border-2 border-tinta px-5 text-center text-[18px] font-bold text-tinta"
+            >
+              Ver en Google
+            </a>
+            <a
+              href={links.google.resena}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[48px] items-center justify-center rounded-lg bg-ocre px-5 text-center text-[18px] font-bold text-tinta"
+            >
+              Déjame una reseña en Google
+            </a>
+          </div>
         </div>
       </footer>
     </>
