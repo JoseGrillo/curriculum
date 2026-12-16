@@ -1,3 +1,5 @@
+export const SITE_URL = "https://josegrillo.vercel.app";
+
 export const links = {
   contact: {
     whatsapp:
@@ -16,8 +18,12 @@ export const links = {
   assets: {
     qrCard: "/qr-tarjeta.svg",
   },
+  google: {
+    ficha: "https://g.page/r/CadtydJ9LSS_ECE",
+    resena: "https://g.page/r/CadtydJ9LSS_ECE/review",
+  },
   navigation: {
-    site: "https://josegrillo.vercel.app/",
+    site: `${SITE_URL}/`,
     business: "#hago",
     products: "#productos",
     trajectory: "#trayectoria",
