@@ -177,7 +177,7 @@ export default function Home() {
             id="hero-title"
             className="mb-6 mt-3.5 font-display text-[40px] font-semibold leading-[1.08] lg:mb-6 lg:mt-5 lg:text-[64px] lg:leading-[1.06]"
           >
-            Construyo las herramientas digitales que tu negocio necesita.
+            Webs, tarjetas QR y automatización para negocios en Tenerife.
           </h1>
           <p className="mb-6 max-w-[600px] text-[22px] text-texto lg:mb-8 lg:text-[24px]">
             Fui dueño y también empleado: conozco un negocio desde los dos lados
