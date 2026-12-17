@@ -138,6 +138,18 @@ const structuredData = {
         "Buenavista del Norte",
       ],
     },
+    // WebSite con name: es la señal principal del nombre del sitio en Google
+    // (og:site_name y <title> son secundarias). url sale de SITE_URL, así que
+    // un cambio de dominio solo se toca en app/data/links.js.
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      name: "José Gregorio Grillo",
+      alternateName: ["José Grillo", "josegrillo.vercel.app"],
+      url: SITE_URL,
+      inLanguage: "es",
+      publisher: { "@id": SERVICE_ID },
+    },
   ],
 };
 
