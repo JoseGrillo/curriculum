@@ -2,6 +2,7 @@ import "./global.css";
 import type { Metadata, Viewport } from "next";
 import { Atkinson_Hyperlegible, Fraunces } from "next/font/google";
 import { SITE_URL, links } from "./data/links";
+import { OG_IMAGE } from "./data/og";
 
 const fraunces = Fraunces({
   weight: ["400", "600"],
@@ -60,14 +61,7 @@ export const metadata: Metadata = {
     title: SOCIAL_TITLE,
     description: META_DESCRIPTION,
     locale: "es_ES",
-    images: [
-      {
-        url: "/images/og-jose-grillo.jpg",
-        width: 1200,
-        height: 630,
-        alt: "José Gregorio Grillo · Herramientas digitales para negocios, Tenerife",
-      },
-    ],
+    images: [OG_IMAGE],
   },
 
   twitter: {
@@ -76,7 +70,7 @@ export const metadata: Metadata = {
     creator: "@grillojg",
     title: SOCIAL_TITLE,
     description: META_DESCRIPTION,
-    images: ["/images/og-jose-grillo.jpg"],
+    images: [OG_IMAGE.url],
   },
 
   robots: {
