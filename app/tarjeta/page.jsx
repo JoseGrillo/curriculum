@@ -1,12 +1,36 @@
 import Image from "next/image";
 import { links } from "../data/links";
+import { OG_IMAGE } from "../data/og";
+
+// The card defines its own openGraph and twitter blocks: Next replaces these
+// nested objects per top-level key, so anything omitted would silently be
+// dropped instead of inherited (that is how og:url used to point to the home).
+const CARD_TITLE = "José Gregorio Grillo · Tarjeta de contacto · Tenerife";
+const CARD_DESCRIPTION =
+  "Tarjeta de contacto de José Gregorio Grillo: QR, WhatsApp, teléfono, correo, web, reseñas de Google y proyectos.";
 
 export const metadata = {
-  title: "José Gregorio Grillo · Tarjeta de contacto · Tenerife",
-  description:
-    "Tarjeta de contacto de José Gregorio Grillo: QR, WhatsApp, teléfono, correo, web, reseñas de Google y proyectos.",
+  title: CARD_TITLE,
+  description: CARD_DESCRIPTION,
   alternates: {
     canonical: "/tarjeta",
+  },
+  openGraph: {
+    type: "profile",
+    url: "/tarjeta",
+    siteName: "José Gregorio Grillo",
+    title: CARD_TITLE,
+    description: CARD_DESCRIPTION,
+    locale: "es_ES",
+    images: [OG_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@grillojg",
+    creator: "@grillojg",
+    title: CARD_TITLE,
+    description: CARD_DESCRIPTION,
+    images: [OG_IMAGE.url],
   },
 };
 
