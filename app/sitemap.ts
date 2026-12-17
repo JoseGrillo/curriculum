@@ -5,7 +5,7 @@ import { SITE_URL } from "./data/links";
 // change; new Date() would move on every build and be ignored. Bump the
 // matching constant by hand when that page's content changes.
 // Source: last commit touching each page file (2026-12-17, git log).
-const HOME_LAST_MODIFIED = "2026-12-16";
+const HOME_LAST_MODIFIED = "2026-12-17";
 const CARD_LAST_MODIFIED = "2026-12-17";
 
 export default function sitemap(): MetadataRoute.Sitemap {
