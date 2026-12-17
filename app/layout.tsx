@@ -34,19 +34,6 @@ export const metadata: Metadata = {
   title: META_TITLE,
   description: META_DESCRIPTION,
 
-  keywords: [
-    "Herramientas digitales para negocios",
-    "Tenerife",
-    "Reservas",
-    "Pedidos por QR",
-    "Automatización",
-    "Páginas web",
-    "VYVOC",
-    "botgrilo",
-    "DIAGNOSTA",
-    "José Gregorio Grillo",
-  ],
-
   authors: [{ name: "José Gregorio Grillo", url: SITE_URL }],
   creator: "José Gregorio Grillo",
 
@@ -55,7 +42,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    type: "profile",
+    type: "website",
     url: SITE_URL,
     siteName: "José Gregorio Grillo",
     title: SOCIAL_TITLE,
@@ -78,12 +65,12 @@ export const metadata: Metadata = {
     follow: true,
   },
 
+  icons: {
+    icon: "/favicon.ico",
+  },
+
   verification: {
-    google: [
-      "lfYru5NNa1FoaZ7qrfRJVA09WlMpqJBGWdR8JPoNtrI",
-      // token heredado, sin cuenta conocida; se puede quitar cuando Goyo confirme
-      "67dW8fkF0qzhLWdLgAQqp5C2WrWpmGV3nYUYhgiWFAU",
-    ],
+    google: "lfYru5NNa1FoaZ7qrfRJVA09WlMpqJBGWdR8JPoNtrI",
   },
 };
 
