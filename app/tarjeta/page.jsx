@@ -22,6 +22,8 @@ export const metadata = {
     title: CARD_TITLE,
     description: CARD_DESCRIPTION,
     locale: "es_ES",
+    firstName: "José Gregorio",
+    lastName: "Grillo",
     images: [OG_IMAGE],
   },
   twitter: {
